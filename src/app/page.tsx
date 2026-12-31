@@ -284,7 +284,7 @@ export default function HomePage() {
         <>
             {<Title order={3}>🔥   Sizzle Reel   🔥</Title>}
             <iframe width="896" height="504"
-                src="https://youtube.com/embed/PGFkJR16bzM">
+                src="https://youtube.com/embed/bMjivMhfkQg">
             </iframe>
         </>
     )
@@ -293,7 +293,7 @@ export default function HomePage() {
         <>
             {<Title order={3}>🔥   Sizzle Reel   🔥</Title>}
             <iframe width="288" height="162"
-                src="https://youtube.com/embed/PGFkJR16bzM">
+                src="https://youtube.com/embed/bMjivMhfkQg">
             </iframe>
         </>
     )
